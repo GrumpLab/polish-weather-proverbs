@@ -1,9 +1,11 @@
 # Empirical Verification of Polish Weather Proverbs (1960–2025): Frost Signal Erosion, Global Brightening Artifacts, and Robustness of Wind Advection Rules
 
+**Author:** Radosław D. Ostrowski  
+**Affiliation:** Theological Seminary of the Old Catholic Church of the Eastern and Western Rite in Bulgaria (Rector); M.A., Faculty of Journalism and Political Science, University of Warsaw  
+**Corresponding author / ORCID iD:** *[corresponding email and ORCID iD to be inserted prior to submission]*  
 **Running head:** Empirical Verification of Polish Weather Proverbs (1960–2025)  
 **Target journal:** *International Journal of Climatology* (Royal Meteorological Society / Wiley)  
 **Article type:** Research Article (Free Format submission compliant with RMetS/Wiley Author Guidelines)  
-**Authors & ORCID iDs:** *[Author names, affiliations, corresponding author email, and ORCID iDs to be inserted on title page]*  
 **Date:** December 2026
 
 ---
@@ -496,9 +498,10 @@ Our 1993–2025 discovery scan reinforces this message constructively. Rather th
 ## Statements and Declarations
 
 - **Data Availability Statement:** Daily meteorological data are publicly accessible via the Open-Meteo Archive API (ERA5; https://open-meteo.com). The curated Polish proverb corpus, operational ontology (`METEO_ONTOLOGY`), backtest outputs (`wyniki_przyslowia_6_miast.csv`, `results/wyniki_polska.csv`, `results/nowe_przyslowia_1993_2025.csv`), publication figures, and full analysis code are publicly available at https://github.com/GrumpLab/polish-weather-proverbs (to be archived with a permanent Zenodo DOI upon acceptance).
-- **Author Contributions (CRediT):** *[To be completed prior to submission: Conceptualization, Methodology, Software, Validation, Formal Analysis, Writing – Original Draft, Writing – Review & Editing, Visualization.]*
-- **Conflict of Interest / Competing Interests:** The authors declare no competing financial or non-financial interests.
-- **Funding:** *[To be completed prior to submission.]*
+- **Author Contributions (CRediT):** Radosław D. Ostrowski: Conceptualization, Methodology, Software, Validation, Formal Analysis, Investigation, Data Curation, Writing – Original Draft, Writing – Review & Editing, Visualization.
+- **Conflict of Interest / Competing Interests:** The author declares no competing financial or non-financial interests.
+- **Funding:** This research received no external funding.
+- **Use of AI-Assisted Technologies:** AI-assisted tools were used for Python code drafting, statistical scripting support, and English language editing; the author verified all data, statistical outputs, citations, and conclusions and takes full responsibility for the content of the manuscript.
 
 ---
 

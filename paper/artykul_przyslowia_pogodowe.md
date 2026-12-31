@@ -2,6 +2,8 @@
 
 **Tytuł angielski:** *Empirical Verification of Polish Weather Proverbs (1960–2025): Frost Signal Erosion, Global Brightening Artifacts, and Robustness of Wind Advection Rules*
 
+**Autor:** mgr Radosław D. Ostrowski  
+**Afiliacja / nota biograficzna:** Rektor Seminarium Duchownego Kościoła Starokatolickiego Obrządku Wschodniego i Zachodniego w Bułgarii; absolwent Wydziału Dziennikarstwa i Nauk Politycznych Uniwersytetu Warszawskiego  
 **Profil redakcyjny:** *Przegląd Geofizyczny* / *International Journal of Climatology* (szkic gotowy do redakcji)  
 **Data wersji:** grudzień 2026
 

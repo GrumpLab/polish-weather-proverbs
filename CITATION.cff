@@ -3,7 +3,9 @@ title: "Empirical Verification of Polish Weather Proverbs (1960–2025): Frost S
 message: "If you use this dataset, ontology, or verification code in your research, please cite this repository."
 type: software
 authors:
-  - name: "GrumpLab Research Project"
+  - family-names: "Ostrowski"
+    given-names: "Radosław D."
+    affiliation: "Theological Seminary of the Old Catholic Church of the Eastern and Western Rite in Bulgaria"
 repository-code: "https://github.com/GrumpLab/polish-weather-proverbs"
 url: "https://github.com/GrumpLab/polish-weather-proverbs"
 abstract: "Reproducibility package, formalized METEO_ONTOLOGY, ERA5 backtest results (1960–2025 across six Polish cities), publication figures, and 1993–2025 systematic rule-discovery outputs for 688 Polish weather proverbs (501 operational rules)."
