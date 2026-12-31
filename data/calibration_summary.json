@@ -1,0 +1,132 @@
+{
+  "maciej_benchmark": [
+    {
+      "miasto": "Gdańsk",
+      "region": "wybrzeże",
+      "N_warunek": 32,
+      "N_sukces": 20,
+      "Skutecznosc": 62.5,
+      "Baseline": 37.9,
+      "Lift_pp": 24.6,
+      "Acc_1960_1992": 75.0,
+      "Acc_1993_2025": 41.7,
+      "Delta_pp": -33.3
+    },
+    {
+      "miasto": "Kraków",
+      "region": "południe",
+      "N_warunek": 28,
+      "N_sukces": 19,
+      "Skutecznosc": 67.9,
+      "Baseline": 37.9,
+      "Lift_pp": 30.0,
+      "Acc_1960_1992": 80.0,
+      "Acc_1993_2025": 53.8,
+      "Delta_pp": -26.2
+    },
+    {
+      "miasto": "Lublin",
+      "region": "wschód",
+      "N_warunek": 32,
+      "N_sukces": 20,
+      "Skutecznosc": 62.5,
+      "Baseline": 40.9,
+      "Lift_pp": 21.6,
+      "Acc_1960_1992": 73.7,
+      "Acc_1993_2025": 46.2,
+      "Delta_pp": -27.5
+    },
+    {
+      "miasto": "Suwałki",
+      "region": "północny wschód",
+      "N_warunek": 42,
+      "N_sukces": 35,
+      "Skutecznosc": 83.3,
+      "Baseline": 60.6,
+      "Lift_pp": 22.7,
+      "Acc_1960_1992": 91.7,
+      "Acc_1993_2025": 72.2,
+      "Delta_pp": -19.4
+    },
+    {
+      "miasto": "Warszawa",
+      "region": "centrum",
+      "N_warunek": 31,
+      "N_sukces": 19,
+      "Skutecznosc": 61.3,
+      "Baseline": 39.4,
+      "Lift_pp": 21.9,
+      "Acc_1960_1992": 68.4,
+      "Acc_1993_2025": 50.0,
+      "Delta_pp": -18.4
+    },
+    {
+      "miasto": "Wrocław",
+      "region": "południowy zachód",
+      "N_warunek": 27,
+      "N_sukces": 12,
+      "Skutecznosc": 44.4,
+      "Baseline": 21.2,
+      "Lift_pp": 23.2,
+      "Acc_1960_1992": 53.3,
+      "Acc_1993_2025": 33.3,
+      "Delta_pp": -20.0
+    }
+  ],
+  "patryk_benchmark": [
+    {
+      "miasto": "Gdańsk",
+      "region": "wybrzeże",
+      "Acc_7d": 75.8,
+      "Acc_14d": 86.4,
+      "Baseline_przed_17_03": 69.7,
+      "Acc_7d_1960_1992": 66.7,
+      "Acc_7d_1993_2025": 84.8
+    },
+    {
+      "miasto": "Kraków",
+      "region": "południe",
+      "Acc_7d": 80.3,
+      "Acc_14d": 92.4,
+      "Baseline_przed_17_03": 74.2,
+      "Acc_7d_1960_1992": 78.8,
+      "Acc_7d_1993_2025": 81.8
+    },
+    {
+      "miasto": "Lublin",
+      "region": "wschód",
+      "Acc_7d": 78.8,
+      "Acc_14d": 84.8,
+      "Baseline_przed_17_03": 65.2,
+      "Acc_7d_1960_1992": 75.8,
+      "Acc_7d_1993_2025": 81.8
+    },
+    {
+      "miasto": "Suwałki",
+      "region": "północny wschód",
+      "Acc_7d": 65.2,
+      "Acc_14d": 72.7,
+      "Baseline_przed_17_03": 53.0,
+      "Acc_7d_1960_1992": 63.6,
+      "Acc_7d_1993_2025": 66.7
+    },
+    {
+      "miasto": "Warszawa",
+      "region": "centrum",
+      "Acc_7d": 78.8,
+      "Acc_14d": 92.4,
+      "Baseline_przed_17_03": 71.2,
+      "Acc_7d_1960_1992": 72.7,
+      "Acc_7d_1993_2025": 84.8
+    },
+    {
+      "miasto": "Wrocław",
+      "region": "południowy zachód",
+      "Acc_7d": 86.4,
+      "Acc_14d": 97.0,
+      "Baseline_przed_17_03": 77.3,
+      "Acc_7d_1960_1992": 81.8,
+      "Acc_7d_1993_2025": 90.9
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Caches & local environments
+raw_cache/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Raw/intermediate ERA5 weather files (reproducible via scripts/fetch_weather.py & engine/1_preprocess.py)
+data/weather_cache/
+meteo_6_miast_1960_2025.parquet
+
+# Non-academic / editorial / promotional workspace artifacts
+memy/
+website/
+publikacja/
+STYLE_GUIDE.md
+przyslowia_imiona_100.md
+data/przyslowia_imiona_100.json
+scripts/compose_memes.py
+scripts/analyze_proverbs.py
+scripts/scraper.py

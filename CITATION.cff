@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Empirical Verification of Polish Weather Proverbs (1960–2025): Frost Signal Erosion, Global Brightening Artifacts, and Robustness of Wind Advection Rules"
+message: "If you use this dataset, ontology, or verification code in your research, please cite this repository."
+type: software
+authors:
+  - name: "GrumpLab Research Project"
+repository-code: "https://github.com/GrumpLab/polish-weather-proverbs"
+url: "https://github.com/GrumpLab/polish-weather-proverbs"
+abstract: "Reproducibility package, formalized METEO_ONTOLOGY, ERA5 backtest results (1960–2025 across six Polish cities), publication figures, and 1993–2025 systematic rule-discovery outputs for 688 Polish weather proverbs (501 operational rules)."
+keywords:
+  - weather proverbs
+  - weather lore
+  - ERA5 reanalysis
+  - climate change
+  - global brightening
+  - wind advection
+  - Julian calendar
+  - Poland
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-31"
